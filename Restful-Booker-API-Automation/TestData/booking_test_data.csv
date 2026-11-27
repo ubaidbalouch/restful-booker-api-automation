@@ -1,0 +1,6 @@
+test_case,firstname,lastname,totalprice,depositpaid,checkin,checkout,additionalneeds,expected_result
+valid_booking,Ubaid,Baloch,1500,true,2026-12-01,2026-12-05,Breakfast,success
+missing_firstname,,Ahmed,1200,true,2026-12-02,2026-12-06,Lunch,failure
+missing_bookingdates,Ali,Khan,2000,false,,,Dinner,failure
+invalid_totalprice_type,Sara,Malik,1500,true,2026-12-03,2026-12-07,Breakfast,failure
+valid_booking_2,Ahmed,Raza,1800,true,2026-12-04,2026-12-08,None,success
