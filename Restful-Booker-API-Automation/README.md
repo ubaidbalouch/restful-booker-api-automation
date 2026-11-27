@@ -1,7 +1,5 @@
 # Restful Booker API Automation
 
-![API Tests](https://github.com/ubaidbalouch/Restful-Booker-API-Automation/actions/workflows/newman.yml/badge.svg)
-
 Automated API testing project built with **Postman** and **Newman** against the public [Restful Booker](https://restful-booker.herokuapp.com) practice API. It covers a full end-to-end booking workflow with chained requests, plus data-driven authentication and booking tests powered by CSV files.
 
 > **Note:** Restful Booker is a public API built for testing practice. The `admin / password123` credentials used here are the demo credentials from its official documentation, not real secrets.
@@ -62,7 +60,7 @@ One fresh booking is created per run and passed through the whole flow using env
 | 10 | DELETE with Valid Token | Returns 201 |
 | 11 | Verify Deleted Booking | GET on the deleted booking returns 404 |
 
-**Latest report:** 11 requests, 23 assertions, 0 failures. See [`Reports/E2E-Report.html`](Reports/E2E-Report.html).
+**Latest report:** 11 requests, 23 assertions, 0 failures.
 
 ### 2. Login Data-Driven
 
