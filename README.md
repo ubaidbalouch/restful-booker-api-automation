@@ -28,15 +28,18 @@ Automated API testing project built with **Postman** and **Newman** against the 
 
 ```text
 Restful-Booker-API-Automation/
+├── .github/
+│   └── workflows/
 ├── Collections/
 │   └── Restful Booker API Automation.postman_collection.json
 ├── Environments/
 │   └── Restful Booker QA.postman_environment.json
+├── Reports/
+│   └── E2E-Report.html
 ├── TestData/
 │   ├── login-data.csv
 │   └── booking_test_data.csv
-├── Reports/
-│   └── E2E-Report.html
+├── .gitignore
 └── README.md
 ```
 
