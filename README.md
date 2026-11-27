@@ -60,7 +60,7 @@ One fresh booking is created per run and passed through the whole flow using env
 | 10 | DELETE with Valid Token | Returns 201 |
 | 11 | Verify Deleted Booking | GET on the deleted booking returns 404 |
 
-**Latest report:** 11 requests, 23 assertions, 0 failures. See [`Reports/E2E-Report.html`](Reports/E2E-Report.html).
+**Latest report:** 11 requests, 23 assertions, 0 failures. See [`https://github.com/ubaidbalouch/restful-booker-api-automation/tree/main/Restful-Booker-API-Automation/Reports`](Reports/E2E-Report.html).
 
 ### 2. Login Data-Driven
 
